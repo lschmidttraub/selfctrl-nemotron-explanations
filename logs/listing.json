@@ -1,0 +1,92 @@
+{
+  "rollouts/2_after_training.eval": {
+    "eval_id": "a5giMpDVkmxGuiKWxZAG9W",
+    "run_id": "rollouts_2_after_training",
+    "task": "Rollouts after explanation training",
+    "task_id": "rollouts_2_after_training",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl+selfctrl-explanation-lora",
+    "started_at": "2026-11-17T17:00:00+00:00",
+    "completed_at": "2026-11-17T17:00:00+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "rollouts/1_before_training.eval": {
+    "eval_id": "9a3zRiiZVe7StdshkPCDxY",
+    "run_id": "rollouts_1_before_training",
+    "task": "Rollouts before training (base model)",
+    "task_id": "rollouts_1_before_training",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-11-17T17:00:00+00:00",
+    "completed_at": "2026-11-17T17:00:00+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "explanations/3_after_training.eval": {
+    "eval_id": "BJcHvN8Ju4hvNZGuXMxg7q",
+    "run_id": "explanations_3_after_training",
+    "task": "Explanations after explanation training",
+    "task_id": "explanations_3_after_training",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl+selfctrl-explanation-lora",
+    "started_at": "2026-11-17T17:00:00+00:00",
+    "completed_at": "2026-11-17T17:00:00+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.9566473988439307,
+      "params": {}
+    }
+  },
+  "explanations/2_during_training.eval": {
+    "eval_id": "L3PmFBwroH8p6v5VrUBpn9",
+    "run_id": "explanations_2_during_training",
+    "task": "Explanations during training (17 updates)",
+    "task_id": "explanations_2_during_training",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl+selfctrl-explanation-lora",
+    "started_at": "2026-11-17T17:00:00+00:00",
+    "completed_at": "2026-11-17T17:00:00+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.19117647058823528,
+      "params": {}
+    }
+  },
+  "explanations/1_before_training.eval": {
+    "eval_id": "QbGc6bUepYqmBX4AjUJbhh",
+    "run_id": "explanations_1_before_training",
+    "task": "Explanations before training (base model)",
+    "task_id": "explanations_1_before_training",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-11-17T17:00:00+00:00",
+    "completed_at": "2026-11-17T17:00:00+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.24566473988439305,
+      "params": {}
+    }
+  }
+}
